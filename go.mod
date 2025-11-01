@@ -1,6 +1,6 @@
 module github.com/yukanamori/s3gcstransfer
 
-go 1.24
+go 1.21
 
 require (
 	cloud.google.com/go/storage v1.33.0
